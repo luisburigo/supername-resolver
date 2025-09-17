@@ -12,7 +12,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@bako-id/sdk": "0.0.20",
+    "@bako-id/sdk": "0.0.21",
     "@wagmi/core": "^2.20.3",
     "fuels": "0.101.3",
     "typescript": "^5.9.2",

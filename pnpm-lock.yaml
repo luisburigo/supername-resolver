@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@bako-id/sdk':
-        specifier: 0.0.20
-        version: 0.0.20(fuels@0.101.3(vitest@3.0.9(@types/node@20.19.11)))
+        specifier: 0.0.21
+        version: 0.0.21(fuels@0.101.3(vitest@3.0.9(@types/node@20.19.11)))
       '@wagmi/core':
         specifier: ^2.20.3
         version: 2.20.3(typescript@5.9.2)(viem@2.37.1(typescript@5.9.2))
@@ -208,8 +208,8 @@ packages:
     resolution: {integrity: sha512-ruv7Ae4J5dUYULmeXw1gmb7rYRz57OWCPM57pHojnLq/3Z1CK2lNSLTCVjxVk1F/TZHwOZZrOWi0ur95BbLxNQ==}
     engines: {node: '>=6.9.0'}
 
-  '@bako-id/sdk@0.0.20':
-    resolution: {integrity: sha512-c5oGNWfagQu/3si/4fG1P3vduhu2Wwu42lq+FkVurwKTozhv4E5C5MHksLz7KOxWeReEzgPLGE+d4UHe+tHvWg==}
+  '@bako-id/sdk@0.0.21':
+    resolution: {integrity: sha512-7cShrrdNvWwAbDiApv54aYvj7+cxEMzroCjz3xywc6I2ok/cGazObdaOWRfy7tvwPetkYTUAkY4imevqBooxNg==}
     peerDependencies:
       fuels: ^0.101.3
 
@@ -2489,7 +2489,7 @@ snapshots:
       '@babel/helper-string-parser': 7.27.1
       '@babel/helper-validator-identifier': 7.27.1
 
-  '@bako-id/sdk@0.0.20(fuels@0.101.3(vitest@3.0.9(@types/node@20.19.11)))':
+  '@bako-id/sdk@0.0.21(fuels@0.101.3(vitest@3.0.9(@types/node@20.19.11)))':
     dependencies:
       '@fuel-ts/errors': 0.100.6
       fuels: 0.101.3(vitest@3.0.9(@types/node@20.19.11))
